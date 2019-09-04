@@ -2,7 +2,12 @@
 
 You have found the easiest and most flexible way to mix your VCV Rack patches to a stereo output. Glue the Giant's modular bus mixers chain three stereo buses that can be used for a master bus and effects buses or any routing you can imagine.
 
-When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where to route your audio buses.
+When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where to route your audio buses. While there are already many modules to mix down VCV Rack patches, this is such a common task that having one more option is a good thing.
 
 ### Example Usage
-A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV input to create a constant power auto pan). The Bus Route module could send both sounds to single reverb effect on the orange bus and keep the red bus connected as the master bus. The mixer modules control how much of each instrument is sent to the reverb (maybe very little for the bass). All bus mixer models on your rack would connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
+A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV input to create a constant power auto pan). The Bus Route module could send both sounds to single reverb effect on the orange bus and keep the red bus connected as the master bus. The mixer modules control how much of each instrument is sent to the reverb (maybe very little for the bass).
+
+All bus mixer models on your rack would connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
+
+### Share a Video
+If you produce or see a video with the Glue the Giant modular mixers in use, we should share the video here.
