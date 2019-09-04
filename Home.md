@@ -13,4 +13,4 @@ All bus mixer models on your rack would connect through the bus inputs and outpu
 Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Tiny rack modules are easier to control with knobs than with sliders. Do something a little different.
 
 ### Share a Video
-If you produce or see a video with the Glue the Giant modular mixers in use, it would be great to share the video here.
+If you produce or see a video with the Glue the Giant modular mixers in use, share it here.
