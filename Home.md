@@ -9,5 +9,8 @@ A simple setup might include a bass sound to the Mini Bus module and a melody to
 
 All bus mixer models on your rack would connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
 
+### Design Philosophy
+Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Tiny rack modules are easier to control with knobs than with sliders. Do something a little different.
+
 ### Share a Video
 If you produce or see a video with the Glue the Giant modular mixers in use, it would be great to share the video here.
