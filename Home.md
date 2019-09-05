@@ -10,9 +10,13 @@ A simple setup might include a bass sound to the Mini Bus module and a melody to
 All bus mixer modules on your rack connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
 
 ### Design Philosophy
-Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Tiny rack modules are easier to control with knobs than with sliders. Do something a little different.
+Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Tiny rack modules are easier to control with knobs than with sliders. Finally, do something a little different.
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
+
+### More Information
+
+For information about each module, view the repo's ![README](https://github.com/gluethegiant/gtg-rack).
 
 ### Share a Video
 If you produce or see a video that shows the Glue the Giant modular mixers in use, share it here.
