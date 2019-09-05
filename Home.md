@@ -17,4 +17,4 @@ Keep it modular. Keep it simple. With mixers, that means fewer places to control
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
 ### Feedback
-If you produce or see a video that shows the Glue the Giant modular mixers in use, please share it here. If you have any feedback or see any bugs, just open an issue.
+If you produce or see a video that shows the Glue the Giant modular mixers in use, please share it here. If you have any feedback, suggestions, or find any bugs, just open an issue.
