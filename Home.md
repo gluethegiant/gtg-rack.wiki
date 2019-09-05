@@ -16,7 +16,7 @@ Keep it modular. Keep it simple. With mixers, that means fewer places to control
 
 ### More Information
 
-For information about each module, view the repo's ![README](https://github.com/gluethegiant/gtg-rack).
+For information about each module, view the repo's [README](https://github.com/gluethegiant/gtg-rack).
 
 ### Share a Video
 If you produce or see a video that shows the Glue the Giant modular mixers in use, share it here.
