@@ -5,7 +5,7 @@ You have found the easiest and most flexible way to mix your VCV Rack patches to
 When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where and when to route your audio buses. There are already many good modules to mix down VCV Rack patches, but this is such a common task that having one more option is a good thing.
 
 ### Example Usage
-A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV to create a constant power auto pan). The Bus Route module can send both sounds to a single reverb effect on the orange bus and keep the red bus connected as the master bus. The orange knobs on the mixer modules control how much of each instrument is sent to the reverb (maybe very little for the bass).
+A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV to create a constant power auto pan). The Bus Route module can send both sounds to a single reverb effect on the orange bus and keep the red bus connected as the master bus. The orange knobs on the mixer modules control how much of each instrument is sent to the reverb, allowing the amount of reverb on the bass to be tamed.
 
 All bus mixer modules on your rack connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
 
@@ -16,5 +16,5 @@ Keep it modular. Keep it simple. With mixers, that means fewer places to control
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
-### Share a Video
-If you produce or see a video that shows the Glue the Giant modular mixers in use, share it here.
+### Feedback
+If you produce or see a video that shows the Glue the Giant modular mixers in use, please share it here. If you have any feedback or see any bugs, just open an issue.
