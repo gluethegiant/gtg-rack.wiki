@@ -12,7 +12,7 @@ All bus mixer modules on your rack connect through the bus inputs and outputs un
 For information about each module, view the repo's [README](https://github.com/gluethegiant/gtg-rack).
 
 ### Design Philosophy
-Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Tiny rack modules are easier to control with knobs than with sliders. Finally, do something a little different.
+Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Knobs are cooler than sliders. Finally, do something a little different.
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
