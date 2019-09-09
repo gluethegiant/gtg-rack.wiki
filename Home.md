@@ -1,8 +1,8 @@
 # Guide to Glue the Giant's Rack Modules
 
-You have found the easiest and most flexible way to mix your VCV Rack patches to a stereo output. Glue the Giant's modular bus mixers chain three stereo buses that can be used for a master bus and effects buses or any routing you can imagine.
+You have found one of the easiest and most flexible ways to mix your VCV Rack patches to a stereo output. Glue the Giant's modular bus mixers chain three stereo buses that can be used for a master bus and effects buses or any routing you can imagine.
 
-When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where and when to route your audio buses. There are already many good modules to mix down VCV Rack patches, but this is such a common task that having one more option is a good thing.
+When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where and when to route your audio buses. There are already many good modules to mix down VCV Rack patches, but this is a common task and having another option is a good thing.
 
 ### Example Usage
 A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV to create a constant power auto pan). The Bus Route module can send both sounds to a single reverb effect on the orange bus and keep the red bus connected as the master bus. The orange knobs on the mixer modules control how much of each instrument is sent to the reverb, allowing the amount of reverb on the bass to be tamed.
