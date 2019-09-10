@@ -12,7 +12,7 @@ The orange and blue buses are usually meant for effect sends. For example, the o
 2. Route a snare sound to the input on a Mini Bus Mixer.
 3. Add a Bus Route module and a Bus Depot module.
 4. Connect everything up. (This step is easier than it sounds. It's a modular environment and everything has to be connected.) Connect one Mini Bus BUS OUT to the other Mini Bus BUS IN. Connect the next Mini Bus BUS OUT to the Bus Route BUS IN. Connect the Bus Route BUS OUT to the Bus Depot BUS IN. Connect the LEFT RIGHT outputs of the Bus Depot to your left and right audio outputs.
-5. Connect up your master bus (with no effects) by connecting both red outputs to both red inputs on the Bus Route module (you could add EQ, a limiter, or other master effects on this bus later).
+5. Connect up your master bus (with no effects) by connecting both red outputs to both red inputs on the Bus Route module (you could add EQ, a limiter, or other master effects on this bus later, although you probably want true mastering effects between your Bus Depot and your audio outputs or audio recorder).
 6. Connect the orange outputs of the Bus Route module to a reverb effect. Connect the reverb effect outputs back to the orange inputs on the Bus Route module. Adjust your reverb effect to a fully wet signal. (If it's not a stereo reverb effect, you can create two outputs with the CTRL key and connect them back up to left and right orange inputs of the Bus Route module.)
 7. Mix down your patch. Now when you adjust your red knobs for each instrument, you adjust their master levels. When you adjust the orange knob for each instrument, you adjust the amount of reverb. The kick should probably have very little to no reverb, but you might want a lot of reverb on the snare.
 
