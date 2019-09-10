@@ -9,6 +9,8 @@ A simple setup might include a bass sound to the Mini Bus module and a melody to
 
 All bus mixer modules on your rack connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
 
+If the above text was confusing, try [A Letter to a Troubled VCV Forum Member](https://github.com/gluethegiant/gtg-rack/wiki).
+
 For information about each module, view the repo's [README](https://github.com/gluethegiant/gtg-rack).
 
 ### Design Philosophy
