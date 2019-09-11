@@ -5,7 +5,7 @@ You have found one of the easiest and most flexible ways to mix your VCV Rack pa
 When using modular bus mixers, you decide where on the rack to include each of your mixer strips, how many to include, and where and when to route your audio buses. There are already modules that can mix VCV Rack patches to stereo outputs, but this is a common task and having another option is a good thing.
 
 ### Example Usage
-A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV to create a constant power auto pan). The Bus Route module can send both sounds to a single reverb effect on the orange bus and keep the red bus connected as the master bus. The orange knobs on the mixer modules control how much of each instrument is sent to the reverb, allowing the amount of reverb on the bass to be tamed.
+A simple setup might include a bass sound to the Mini Bus module and a melody to the School Bus module (a module that could include a bi-directional LFO connected to the pan CV to create a constant power auto pan). The Bus Route module can send both sounds to a single reverb effect on the orange bus and keep the red bus connected as the master bus. The red knobs on the mixer modules would then control master levels. The orange knobs would control how much of each instrument is sent to the reverb, allowing the amount of reverb on the bass to be tamed.
 
 All bus mixer modules on your rack connect through the bus inputs and outputs until the Bus Depot module. The Bus Depot turns them into a stereo mix.
 
