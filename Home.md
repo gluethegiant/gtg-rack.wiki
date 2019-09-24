@@ -15,9 +15,6 @@ If the above text was confusing, try [A Letter to a Troubled VCV Forum Member](h
 
 For technical information about each module, view the repo's [README](https://github.com/gluethegiant/gtg-rack) file.
 
-### Design Philosophy
-Keep it modular. Keep it simple. With mixers, that means fewer places to control levels and not more. Use knobs. Knobs are cooler than sliders. Finally, do something a little different.
-
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
 ### Feedback
