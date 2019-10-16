@@ -15,5 +15,3 @@ For technical information about each module, view the repo's [README](https://gi
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
-### Video Examples
-If you produce or see a video that shows the Glue the Giant modular mixers in use, please share it here.
