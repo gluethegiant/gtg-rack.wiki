@@ -1,16 +1,18 @@
 # User's Guide to the Modular Bus Mixers
 
 Glue the Giant's Modular Bus Mixers give you one of the easiest and most flexible ways to mix your VCV Rack patches to a stereo output.
+They can route send effects, form mix groups, and encourage creative audio routing.
+With features like auto faders, polyphonic stereo spread, and integrated latency compensation, they're also fun to use.
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
-## The Fun Contents
+## Extra Contents
 
-[Why Use Modular Mixers](https://github.com/gluethegiant/gtg-rack/wiki/Why-Use-Modular-Mixers)
+[How They Work](https://github.com/gluethegiant/gtg-rack/wiki/How-They-Work)
+
 [Send Effects: Example and Tutorial](https://github.com/gluethegiant/gtg-rack/wiki/Send-Effects:-Example-and-Tutorial)
-[Mix Groups: Example and Tutorial](https://github.com/gluethegiant/gtg-rack/wiki/Mix-Groups:-Example-and-Tutorial)
 
-## The Boring Overview of Each Module
+## Overview of Each Module
 
 ### 1. Mini Bus Mixer
 
