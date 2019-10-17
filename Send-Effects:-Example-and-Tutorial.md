@@ -4,8 +4,6 @@
 
 ## Send Effects with Modular Bus Mixers
 
-coming with the release of 1.0.3.
-
 ## Build this Patch
 
 Coming with the release of 1.0.3.
