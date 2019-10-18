@@ -20,7 +20,7 @@ They also provide features like auto faders, polyphonic stereo spread, and manua
 ## Why Use Modular Mixers?
 
 * The number of mixer modules grows dynamically as your patches grow
-* Place mixer strips or mix groups near audio sources
+* Optionally place mixer strips or mix groups near audio sources
 * Module placement can be both attractive and functional
 * Specialty mixer strips for different sound sources
 * Modular mixing inspires creative audio routing (just like modular synths inspire creative synthesis)
