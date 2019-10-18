@@ -1,5 +1,3 @@
-# How They Work
-
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/images/HowTheyWork.png)
 
 ## What's in the Screenshot?

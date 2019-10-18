@@ -1,5 +1,3 @@
-# Send Effects: Example and Tutorial
-
 The example below shows routing that takes advantage of modular mixing.
 
 ## A Delay Send that Loops Back to the Reverb Send
