@@ -11,21 +11,21 @@ They also provide features like auto faders, polyphonic stereo spread, and manua
 
 ## Contents
 
-[How They Work](https://github.com/gluethegiant/gtg-rack/wiki/How-They-Work)
+[1. How They Work](https://github.com/gluethegiant/gtg-rack/wiki/1.-How-They-Work)
 
-[An Overview of Each Module](https://github.com/gluethegiant/gtg-rack/wiki/An-Overview-of-Each-Module)
+[2. An Overview of Each Module](https://github.com/gluethegiant/gtg-rack/wiki/2.-An-Overview-of-Each-Module)
 
-[Send Effects: Example and Tutorial](https://github.com/gluethegiant/gtg-rack/wiki/Send-Effects:-Example-and-Tutorial)
+[3. Send Effects: Example and Tutorial](https://github.com/gluethegiant/gtg-rack/wiki/3.-Send-Effects:-Example-and-Tutorial)
 
 ## Why Use Modular Mixers?
 
 * The number of mixer modules grows and shrinks dynamically as your patches grow and shrink
-* You can place mix groups or individual mixer strips next to audio sources
-* Module placement can be both attractive and functional
+* Place mix groups or individual mixer strips next to audio sources
+* Module placement is both attractive and functional
 * Specialty mixer strips for different sound sources
 * Features like pop filters, auto faders, polyphonic stereo spread, input gain, and latency compensation
 * Modular mixing inspires creative audio routing (just like modular synths inspire creative synthesis)
-* Using modular mixers is fun
+* Using modular mixers is fun!
 
 ## Further Reading
 
