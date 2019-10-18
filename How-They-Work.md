@@ -40,13 +40,3 @@ When used on mix groups, the BUS OUT on a Bus Depot module can be connected to t
 Note that in the above example, the last Bus Depot module also has inputs connect to the AUX IN.
 This can provide another way to chain audio mix groups.
 In addition, the AUX IN can allow a Bus Depot to become a vu meter and auto fader for any audio source.
-
-## Why Use Modular Mixers?
-
-* The number of mixer modules grows and shrinks dynamically as your patches grow and shrink
-* You can place mix groups or individual mixer strips next to audio sources
-* Module placement can be both attractive and functional
-* Specialty mixer strips for different sound sources
-* Features like pop filters, auto faders, polyphonic stereo spread, input gain, and latency compensation
-* Modular mixing inspires creative audio routing (just like modular synths inspire creative synthesis)
-* Using modular mixers is fun

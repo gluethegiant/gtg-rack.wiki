@@ -1,6 +1,6 @@
 # Send Effects: Example and Tutorial
 
-The example below shows send effect routing that takes full advantage of modular mixing.
+The example below shows routing that takes advantage of modular mixing.
 
 ## A Delay Send that Loops Back to the Reverb Send
 
@@ -13,7 +13,7 @@ The Enter Bus module merges the Delay effects onto both the orange bus and the r
 This loop back trick allows a portion of the delay effect to make it through the master reverb, giving the whole mix a more natural sound.
 
 Notice that the two Delay modules and the reverb are set to full wet.
-And on Bus Route, the red bus sends are connected directly to the red bus returns, keeping the red bus as the only dry signal.
+And on Bus Route, the red bus sends are connected directly to the red bus returns.
 If unwanted phasing ever occurred from a send effect, the issue could be corrected with Bus Route's sample delays.
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/images/BuildThisPatch-01.png)
@@ -21,8 +21,8 @@ If unwanted phasing ever occurred from a send effect, the issue could be correct
 ## Build this Patch
 
 Most of us learn best by doing.
-Creating the above patch will teach both experts and beginners the use of Modular Bus Mixers.
-And it sounds great.
+Creating the above patch will teach both experts and beginners the use of the Modular Bus Mixers.
+And the patch sounds great.
 
 1. Start with a sequencer and two voices.
 
@@ -64,7 +64,7 @@ You can click the On button on Bus Depot if you ever need silence while adjustin
 * Now right click on the second Resonator and select Sympathetic strings
 * Play with the STRUCTURE, BRIGHTNESS, DAMPING, and POSITION knobs until you get a string sound that you like
 
-7. The patch is starting to sound decent, but it will be much better with mixing and effects.
+7. The patch is starting to sound good, but it will be much better with mixing and effects.
 
 * Add some reverb by routing Bus Route's orange SEND outputs to the Plateau inputs
 * Then connect Plateau's outputs to the orange returns on Bus Route

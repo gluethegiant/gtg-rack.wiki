@@ -15,6 +15,16 @@ They also provide features like auto faders, polyphonic stereo spread, and manua
 
 [Send Effects: Example and Tutorial](https://github.com/gluethegiant/gtg-rack/wiki/Send-Effects:-Example-and-Tutorial)
 
+## Why Use Modular Mixers?
+
+* The number of mixer modules grows and shrinks dynamically as your patches grow and shrink
+* You can place mix groups or individual mixer strips next to audio sources
+* Module placement can be both attractive and functional
+* Specialty mixer strips for different sound sources
+* Features like pop filters, auto faders, polyphonic stereo spread, input gain, and latency compensation
+* Modular mixing inspires creative audio routing (just like modular synths inspire creative synthesis)
+* Using modular mixers is fun
+
 ## An Overview of Each Module
 
 ### 1. Mini Bus Mixer
