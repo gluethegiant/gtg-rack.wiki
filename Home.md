@@ -23,9 +23,9 @@ They also provide features like auto faders, polyphonic stereo spread, and manua
 * Optionally place mixer strips or mix groups near audio sources
 * Module placement can be both attractive and functional
 * Specialty mixer strips for different sound sources
-* Modular mixing inspires creative audio routing (just like modular synths inspire creative synthesis)
+* They inspire creative audio routing (just like modular synths inspire creative synthesis)
 * Features like pop filters, auto faders, polyphonic stereo spread, input gain, and latency compensation
-* Modular mixers are fun!
+* Modular mixers are more fun!
 
 ## Further Reading
 
