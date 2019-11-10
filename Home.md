@@ -5,7 +5,7 @@ You can use monolithic rack modules that mimic real-world mixing consoles, but t
 And other modular mixers tend to make it complicated to route multiple sounds to effect sends.
 
 The Modular Bus Mixers from Glue the Giant are designed for flexible effect sends, mix groups, and audio bus routing similar to what can be found in modern DAWs.
-They also provide features like fade automation, bus auditioning, polyphonic stereo spread, and manual latency compensation.
+They also provide features like fade automation, bus auditioning, polyphonic stereo spread, and latency compensation.
 
 ![Screen Shot](https://github.com/gluethegiant/gtg-rack/blob/master/design/screenshot.png)
 
@@ -19,12 +19,12 @@ They also provide features like fade automation, bus auditioning, polyphonic ste
 
 ## Why Use Modular Mixers?
 
-* Start small (the number of mixer modules grows as your patch grows)
+* Start small and simple (the number of mixer modules grows as your patch grows)
 * They inspire creative audio routing (just like modular synths inspire creative synthesis)
-* Optionally place mixer strips or mix groups near audio sources (placement can be attractive and functional)
+* The placement of modules can be attractive and functional (optionally place mixer strips or mix groups near audio sources)
 * Specialty mixer strips for different sound sources, like a mixer with polyphonic stereo spread
+* Enhance live performances and demonstrations
 * Features like pop filters, fade automation, bus auditions, input gain, and latency compensation
-* Great for live performances and demonstrations
 * Modular mixers are more fun!
 
 ## Further Reading
