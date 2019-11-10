@@ -22,7 +22,6 @@ They also provide features like fade automation, bus auditioning, polyphonic ste
 * Start small and simple (your lightweight mixer grows as your patch grows)
 * The placement of modules can be attractive and functional (optionally place mixer strips or mix groups near audio sources)
 * They inspire creative audio routing (just like modular synths inspire creative synthesis)
-* The placement of modules can be attractive and functional (optionally place mixer strips or mix groups near audio sources)
 * Specialty mixer strips for different sound sources, like a mixer with polyphonic stereo spread
 * Enhance live performances and demonstrations
 * They help you think outside of the (monolithic) box
