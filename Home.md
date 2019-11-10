@@ -24,6 +24,7 @@ They also provide features like fade automation, bus auditioning, polyphonic ste
 * The placement of modules can be attractive and functional (optionally place mixer strips or mix groups near audio sources)
 * Specialty mixer strips for different sound sources, like a mixer with polyphonic stereo spread
 * Enhance live performances and demonstrations
+* They help you think outside of the (monolithic) box
 * Features like pop filters, fade automation, bus auditions, input gain, and latency compensation
 * Modular mixers are more fun!
 
