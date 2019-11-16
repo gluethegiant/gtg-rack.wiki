@@ -2,7 +2,7 @@
 
 Mixing a VCV Rack patch to stereo output is a common task.
 You can use monolithic rack modules that mimic real-world mixing consoles, but they don't take advantage of the power or flexibility inherent in a modular environment.
-And other modular mixers tend to make it complicated to route multiple sounds to effect sends.
+And other modular mixers tend to make it complicated to route multiple sounds to common send effects.
 
 The Modular Bus Mixers from Glue the Giant are designed for flexible effect sends, mix groups, and audio bus routing similar to what can be found in modern DAWs.
 They also provide features like fade automation, bus auditioning, polyphonic stereo spread, and latency compensation.
