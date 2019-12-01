@@ -24,7 +24,7 @@ They also provide features like fade automation, pop filters, mixer and effect a
 * They inspire creative audio routing (just like modular synths inspire creative synthesis)
 * Specialty mixer strips for different sound sources, like a mixer with polyphonic stereo spread
 * Enhance live performances and demonstrations
-* Easily audition (solo) individual mixers, mixer groups, and effect sends with a long press
+* Easily audition (solo) individual mixers, mixer groups, and effect sends by long pressing the on buttons
 * Features like pop filters, fade automation, input preamps, and latency compensation
 * Modular mixers are more fun!
 
